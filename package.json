@@ -1,0 +1,19 @@
+{
+  "name": "autoebook-online-hp-ready",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "latest",
+    "helmet": "latest",
+    "compression": "latest",
+    "dotenv": "latest"
+  }
+}
